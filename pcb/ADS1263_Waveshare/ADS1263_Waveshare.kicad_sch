@@ -3148,16 +3148,16 @@
 		(uuid "9978bf2e-c1c9-44b3-8cbf-bf8ada0c1b9e")
 	)
 	(junction
+		(at 205.74 27.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a3fa243e-8b94-4ebf-80c0-bacdc7df0078")
+	)
+	(junction
 		(at 163.83 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a78cd335-59f9-45ad-a5b4-8aafc34c4a80")
-	)
-	(junction
-		(at 226.06 27.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a86195c6-f251-4b41-a611-020449758552")
 	)
 	(junction
 		(at 90.17 64.77)
@@ -3202,6 +3202,12 @@
 		(uuid "cfd16538-f139-4d18-9d93-655b91d50437")
 	)
 	(junction
+		(at 217.17 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d7083f8c-14d3-4777-829d-d0266c0a09c5")
+	)
+	(junction
 		(at 90.17 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3243,6 +3249,12 @@
 		(color 0 0 0 0)
 		(uuid "fa83b664-fd62-4b4d-8f23-e1263c5238f7")
 	)
+	(junction
+		(at 226.06 27.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fb9b22da-d9a0-4528-b356-54fc8d196248")
+	)
 	(wire
 		(pts
 			(xy 76.2 27.94) (xy 76.2 25.4)
@@ -3252,16 +3264,6 @@
 			(type default)
 		)
 		(uuid "02718ea7-06d2-4dea-8c55-5e632371ecf2")
-	)
-	(wire
-		(pts
-			(xy 219.71 40.64) (xy 219.71 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "02de452a-aba0-428c-9257-a00504d3018c")
 	)
 	(wire
 		(pts
@@ -3375,6 +3377,16 @@
 	)
 	(wire
 		(pts
+			(xy 201.93 27.94) (xy 205.74 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15792d44-cb98-4885-96d6-1272c98f43a7")
+	)
+	(wire
+		(pts
 			(xy 218.44 148.59) (xy 227.33 148.59)
 		)
 		(stroke
@@ -3442,6 +3454,16 @@
 			(type default)
 		)
 		(uuid "224d850c-905b-4c22-bdb6-946b8aa18ed5")
+	)
+	(wire
+		(pts
+			(xy 217.17 24.13) (xy 217.17 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23db175c-4fb0-4e1c-9f9e-fc67ce968baf")
 	)
 	(wire
 		(pts
@@ -3772,6 +3794,16 @@
 			(type default)
 		)
 		(uuid "4bf3da17-670b-4bcc-a4b1-61feba78c2fd")
+	)
+	(wire
+		(pts
+			(xy 205.74 27.94) (xy 226.06 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c89fa41-d23d-4da1-b276-c60f6fe1479d")
 	)
 	(wire
 		(pts
@@ -4302,16 +4334,6 @@
 			(type default)
 		)
 		(uuid "80af46df-9b3a-417d-ac45-39fc8facde89")
-	)
-	(wire
-		(pts
-			(xy 226.06 27.94) (xy 226.06 24.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "82b7c2a8-3eb6-42ad-afb7-2ebf9c24e5c5")
 	)
 	(wire
 		(pts
@@ -4955,16 +4977,6 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 27.94) (xy 226.06 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "df1f748e-b71d-44a9-86ec-6c0b78138ce8")
-	)
-	(wire
-		(pts
 			(xy 26.67 121.92) (xy 36.83 121.92)
 		)
 		(stroke
@@ -5102,6 +5114,16 @@
 			(type default)
 		)
 		(uuid "f356051a-5d0b-4b2c-aeea-27727665d8ed")
+	)
+	(wire
+		(pts
+			(xy 205.74 27.94) (xy 205.74 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5948c52-6407-4b73-b6af-7ab3f79a5c6e")
 	)
 	(wire
 		(pts
@@ -9711,7 +9733,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 226.06 24.13 0)
+		(at 205.74 24.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9721,7 +9743,7 @@
 		(dnp no)
 		(uuid "5e1b14ce-4e77-40dc-b95b-6365961e0a6b")
 		(property "Reference" "#PWR029"
-			(at 226.06 27.94 0)
+			(at 205.74 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9732,7 +9754,7 @@
 			)
 		)
 		(property "Value" "AVDD"
-			(at 226.06 20.574 0)
+			(at 205.74 20.574 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9742,7 +9764,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 226.06 24.13 0)
+			(at 205.74 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9753,7 +9775,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 226.06 24.13 0)
+			(at 205.74 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9764,7 +9786,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 226.06 24.13 0)
+			(at 205.74 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16538,7 +16560,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 219.71 40.64 0)
+		(at 217.17 24.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16548,7 +16570,7 @@
 		(dnp no)
 		(uuid "f98ec793-7eed-467d-9863-f1afbe62ec7a")
 		(property "Reference" "#PWR026"
-			(at 219.71 44.45 0)
+			(at 217.17 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16559,7 +16581,7 @@
 			)
 		)
 		(property "Value" "VCC"
-			(at 219.71 37.084 0)
+			(at 217.17 20.574 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16569,7 +16591,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 219.71 40.64 0)
+			(at 217.17 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16580,7 +16602,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 219.71 40.64 0)
+			(at 217.17 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16591,7 +16613,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 219.71 40.64 0)
+			(at 217.17 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

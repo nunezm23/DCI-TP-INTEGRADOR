@@ -1,0 +1,183 @@
+ERC report (2026-12-05T14:16:50, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (R_*)
+    ; warning
+    @(1050 mils, 2550 mils): Symbol R1 [R]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (R_*)
+    ; warning
+    @(1050 mils, 3150 mils): Symbol R2 [R]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (R_*)
+    ; warning
+    @(1050 mils, 3600 mils): Symbol R5 [R]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (R_*)
+    ; warning
+    @(1050 mils, 4200 mils): Symbol R6 [R]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (R_*)
+    ; warning
+    @(1050 mils, 4500 mils): Symbol R9 [R]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (R_*)
+    ; warning
+    @(1050 mils, 5100 mils): Symbol R10 [R]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (Connector*:*_1x??_*)
+    ; warning
+    @(1100 mils, 1500 mils): Symbol J2 [Conn_01x03]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (Connector*:*_1x??_*)
+    ; warning
+    @(1100 mils, 1900 mils): Symbol J7 [Conn_01x03]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (Connector*:*_1x??_*)
+    ; warning
+    @(1200 mils, 800 mils): Symbol J1 [Conn_01x03]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(1450 mils, 2700 mils): Symbol C1 [C]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(1450 mils, 3000 mils): Symbol C2 [C]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(1450 mils, 3750 mils): Symbol C7 [C]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(1450 mils, 4050 mils): Symbol C8 [C]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(1450 mils, 4650 mils): Symbol C13 [C]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(1450 mils, 4950 mils): Symbol C14 [C]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(1800 mils, 2850 mils): Symbol C3 [C]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(1800 mils, 3900 mils): Symbol C9 [C]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(1800 mils, 4800 mils): Symbol C15 [C]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (R_*)
+    ; warning
+    @(1800 mils, 5800 mils): Symbol R26 [R]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (Connector*:*_1x??_*)
+    ; warning
+    @(2050 mils, 650 mils): Symbol J3 [Conn_01x02]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (Connector*:*_1x??_*)
+    ; warning
+    @(2050 mils, 1000 mils): Symbol J4 [Conn_01x02]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (Connector*:*_2x??_*)
+    ; warning
+    @(2300 mils, 1700 mils): Symbol J8 [Conn_02x05_Odd_Even]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (R_*)
+    ; warning
+    @(2800 mils, 2550 mils): Symbol R3 [R]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (R_*)
+    ; warning
+    @(2800 mils, 3150 mils): Symbol R4 [R]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (R_*)
+    ; warning
+    @(2800 mils, 3600 mils): Symbol R7 [R]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (R_*)
+    ; warning
+    @(2800 mils, 4200 mils): Symbol R8 [R]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (R_*)
+    ; warning
+    @(2800 mils, 4750 mils): Symbol R11 [R]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(3200 mils, 2700 mils): Symbol C4 [C]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(3200 mils, 3000 mils): Symbol C5 [C]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(3200 mils, 3750 mils): Symbol C10 [C]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(3200 mils, 4050 mils): Symbol C11 [C]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (Connector*:*_2x??_*)
+    ; warning
+    @(3300 mils, 1100 mils): Symbol J6 [Conn_02x04_Odd_Even]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(3550 mils, 2850 mils): Symbol C6 [C]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(3550 mils, 3900 mils): Symbol C12 [C]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (Crystal*)
+    ; warning
+    @(5600 mils, 5750 mils): Symbol Y1 [Crystal]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (R_*)
+    ; warning
+    @(5850 mils, 3950 mils): Symbol R17 [R]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (R_*)
+    ; warning
+    @(6000 mils, 2350 mils): Symbol R14 [R]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (R_*)
+    ; warning
+    @(6150 mils, 3800 mils): Symbol R31 [R]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(6150 mils, 5500 mils): Symbol C16 [C]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(6150 mils, 6000 mils): Symbol C17 [C]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(6200 mils, 2800 mils): Symbol C27 [C]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(6250 mils, 3100 mils): Symbol C24 [C]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (R_*)
+    ; warning
+    @(6300 mils, 2600 mils): Symbol R18 [R]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (R_*)
+    ; warning
+    @(6300 mils, 4200 mils): Symbol R30 [R]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (R_*)
+    ; warning
+    @(6400 mils, 3400 mils): Symbol R12 [R]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (R_*)
+    ; warning
+    @(6400 mils, 3600 mils): Symbol R16 [R]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(8050 mils, 1750 mils): Symbol C25 [C]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (R_*)
+    ; warning
+    @(8300 mils, 1650 mils): Symbol R15 [R]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(8600 mils, 6050 mils): Symbol C21 [C]
+[four_way_junction]: Four items connected at 2197100, 444500
+    ; warning
+    @(8650 mils, 1750 mils): Symbol C26 Pin 1 [Passive, Line]
+    @(8650 mils, 1750 mils): Vertical Wire, length 400 mils
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(8800 mils, 1750 mils): Symbol C26 [C]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(8800 mils, 2150 mils): Symbol C28 [C]
+[four_way_junction]: Four items connected at 2260600, 279400
+    ; warning
+    @(8900 mils, 1100 mils): Vertical Wire, length 400 mils
+    @(8900 mils, 1100 mils): Horizontal Wire, length 100 mils
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(9150 mils, 1100 mils): Symbol C29 [C]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(9150 mils, 1500 mils): Symbol C30 [C]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(10300 mils, 6050 mils): Symbol C23 [C]
+[footprint_filter]: Assigned footprint () doesn't match footprint filters (C_*)
+    ; warning
+    @(10650 mils, 6050 mils): Symbol C22 [C]
+
+ ** ERC messages: 57  Errors 0  Warnings 57
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - SPICE model issue
