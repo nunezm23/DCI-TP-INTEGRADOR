@@ -3046,6 +3046,18 @@
 		(uuid "6ae2da07-8028-4ec3-9bdf-f032ba0bbad0")
 	)
 	(rectangle
+		(start 59.69 133.35)
+		(end 128.27 165.1)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "77833c88-7c23-41a2-b29c-2b3d6653719f")
+	)
+	(rectangle
 		(start 12.7 12.7)
 		(end 101.6 57.15)
 		(stroke
@@ -3071,7 +3083,7 @@
 	)
 	(rectangle
 		(start 12.7 133.35)
-		(end 101.6 165.1)
+		(end 59.69 165.1)
 		(stroke
 			(width 0)
 			(type default)
@@ -3082,7 +3094,7 @@
 		(uuid "cce38176-1ea2-458e-94ff-9af5affb217a")
 	)
 	(rectangle
-		(start 101.6 133.35)
+		(start 128.27 133.35)
 		(end 199.39 165.1)
 		(stroke
 			(width 0)
@@ -3095,7 +3107,7 @@
 	)
 	(text "EXTERNAL CRYSTAL OSCILLATOR"
 		(exclude_from_sim no)
-		(at 148.844 162.306 0)
+		(at 164.084 161.29 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3116,7 +3128,7 @@
 	)
 	(text "ANALOG POWER"
 		(exclude_from_sim no)
-		(at 72.644 160.782 0)
+		(at 35.814 161.29 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3156,6 +3168,17 @@
 		)
 		(uuid "92920389-bacb-46cc-96e7-223e190bffb0")
 	)
+	(text "MOUNTING HOLES & FIDUCIALS"
+		(exclude_from_sim no)
+		(at 92.71 161.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1588)
+			)
+		)
+		(uuid "962bb089-9327-46f4-9868-065bbd4f5ab8")
+	)
 	(junction
 		(at 36.83 114.3)
 		(diameter 0)
@@ -3169,13 +3192,13 @@
 		(uuid "0336d0cf-3640-47b4-ab34-67846b46cd0c")
 	)
 	(junction
-		(at 53.34 147.32)
+		(at 38.1 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0eb3fcae-70e4-419d-9865-fb8a3fa9ad22")
 	)
 	(junction
-		(at 168.91 152.4)
+		(at 179.07 154.94)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0fdaba8a-69b6-4569-8637-055b50bcf274")
@@ -3301,7 +3324,7 @@
 		(uuid "80a3f3fa-2e53-4d79-8567-c03dfe99367b")
 	)
 	(junction
-		(at 142.24 152.4)
+		(at 152.4 154.94)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "83daf209-4253-42f6-aac0-0338e57938e0")
@@ -3439,7 +3462,7 @@
 		(uuid "f8d285e3-d207-43cf-bba8-e9829de3d931")
 	)
 	(junction
-		(at 142.24 139.7)
+		(at 152.4 142.24)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fa83b664-fd62-4b4d-8f23-e1263c5238f7")
@@ -3522,7 +3545,7 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 147.32) (xy 41.91 147.32)
+			(xy 16.51 149.86) (xy 26.67 149.86)
 		)
 		(stroke
 			(width 0)
@@ -3532,7 +3555,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 147.32) (xy 67.31 143.51)
+			(xy 52.07 149.86) (xy 52.07 146.05)
 		)
 		(stroke
 			(width 0)
@@ -3602,7 +3625,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 147.32) (xy 67.31 147.32)
+			(xy 38.1 149.86) (xy 52.07 149.86)
 		)
 		(stroke
 			(width 0)
@@ -3622,7 +3645,7 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 152.4) (xy 160.02 152.4)
+			(xy 179.07 154.94) (xy 170.18 154.94)
 		)
 		(stroke
 			(width 0)
@@ -3782,7 +3805,7 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 139.7) (xy 168.91 152.4)
+			(xy 179.07 142.24) (xy 179.07 154.94)
 		)
 		(stroke
 			(width 0)
@@ -3952,7 +3975,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 152.4) (xy 168.91 152.4)
+			(xy 186.69 154.94) (xy 179.07 154.94)
 		)
 		(stroke
 			(width 0)
@@ -4042,7 +4065,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 152.4) (xy 142.24 152.4)
+			(xy 137.16 154.94) (xy 152.4 154.94)
 		)
 		(stroke
 			(width 0)
@@ -4102,7 +4125,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 152.4) (xy 142.24 149.86)
+			(xy 152.4 154.94) (xy 152.4 152.4)
 		)
 		(stroke
 			(width 0)
@@ -4202,7 +4225,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 154.94) (xy 176.53 152.4)
+			(xy 186.69 157.48) (xy 186.69 154.94)
 		)
 		(stroke
 			(width 0)
@@ -4492,7 +4515,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 152.4) (xy 142.24 152.4)
+			(xy 162.56 154.94) (xy 152.4 154.94)
 		)
 		(stroke
 			(width 0)
@@ -4722,7 +4745,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 143.51) (xy 53.34 147.32)
+			(xy 38.1 146.05) (xy 38.1 149.86)
 		)
 		(stroke
 			(width 0)
@@ -4792,7 +4815,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 139.7) (xy 142.24 139.7)
+			(xy 137.16 142.24) (xy 152.4 142.24)
 		)
 		(stroke
 			(width 0)
@@ -5072,7 +5095,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 139.7) (xy 142.24 139.7)
+			(xy 162.56 142.24) (xy 152.4 142.24)
 		)
 		(stroke
 			(width 0)
@@ -5272,7 +5295,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 147.32) (xy 53.34 147.32)
+			(xy 34.29 149.86) (xy 38.1 149.86)
 		)
 		(stroke
 			(width 0)
@@ -5332,7 +5355,7 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 139.7) (xy 160.02 139.7)
+			(xy 179.07 142.24) (xy 170.18 142.24)
 		)
 		(stroke
 			(width 0)
@@ -5362,7 +5385,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 139.7) (xy 142.24 142.24)
+			(xy 152.4 142.24) (xy 152.4 144.78)
 		)
 		(stroke
 			(width 0)
@@ -5591,7 +5614,7 @@
 		(uuid "43d954fb-10d3-48d4-bd3d-609ffc4e9ff6")
 	)
 	(label "VIN_5V"
-		(at 31.75 147.32 0)
+		(at 16.51 149.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5621,7 +5644,7 @@
 		(uuid "4f621e0d-f53b-4e2f-9cac-ca84b97c709a")
 	)
 	(label "XTAL1"
-		(at 127 139.7 180)
+		(at 137.16 142.24 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5731,7 +5754,7 @@
 		(uuid "72b9d9ab-d5bd-4787-9478-5f36c0865b16")
 	)
 	(label "XTAL2"
-		(at 127 152.4 180)
+		(at 137.16 154.94 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6208,7 +6231,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Fiducial")
-		(at 252.73 129.54 0)
+		(at 110.49 151.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6219,7 +6242,7 @@
 		(fields_autoplaced yes)
 		(uuid "04b04a73-a202-40bc-88fe-4dc777ec5b50")
 		(property "Reference" "FID3"
-			(at 255.27 128.2699 0)
+			(at 113.03 149.8599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6230,7 +6253,7 @@
 			)
 		)
 		(property "Value" "Fiducial"
-			(at 255.27 130.8099 0)
+			(at 113.03 152.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6241,7 +6264,7 @@
 			)
 		)
 		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
-			(at 252.73 129.54 0)
+			(at 110.49 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6252,7 +6275,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 252.73 129.54 0)
+			(at 110.49 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6263,7 +6286,7 @@
 			)
 		)
 		(property "Description" "Fiducial Marker"
-			(at 252.73 129.54 0)
+			(at 110.49 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7878,7 +7901,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Fiducial")
-		(at 261.62 120.65 0)
+		(at 91.44 151.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7889,7 +7912,7 @@
 		(fields_autoplaced yes)
 		(uuid "26a05e3e-a0be-4555-8bde-a60a0f5f976e")
 		(property "Reference" "FID2"
-			(at 264.16 119.3799 0)
+			(at 93.98 149.8599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7900,7 +7923,7 @@
 			)
 		)
 		(property "Value" "Fiducial"
-			(at 264.16 121.9199 0)
+			(at 93.98 152.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7911,7 +7934,7 @@
 			)
 		)
 		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
-			(at 261.62 120.65 0)
+			(at 91.44 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7922,7 +7945,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 261.62 120.65 0)
+			(at 91.44 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7933,7 +7956,7 @@
 			)
 		)
 		(property "Description" "Fiducial Marker"
-			(at 261.62 120.65 0)
+			(at 91.44 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8110,7 +8133,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 261.62 109.22 0)
+		(at 116.84 140.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8121,7 +8144,7 @@
 		(fields_autoplaced yes)
 		(uuid "2a94d8a9-7e56-405e-973e-f7af6db0896e")
 		(property "Reference" "H4"
-			(at 264.16 107.9499 0)
+			(at 119.38 139.6999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8131,8 +8154,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MountingHole"
-			(at 264.16 110.4899 0)
+		(property "Value" "M3"
+			(at 119.38 142.2399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8143,7 +8166,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
-			(at 261.62 109.22 0)
+			(at 116.84 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8154,7 +8177,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 261.62 109.22 0)
+			(at 116.84 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8165,7 +8188,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 261.62 109.22 0)
+			(at 116.84 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8186,7 +8209,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 53.34 143.51 0)
+		(at 38.1 146.05 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8196,7 +8219,7 @@
 		(dnp no)
 		(uuid "2cb0b3d9-d348-4e5d-a3c8-593879ccc876")
 		(property "Reference" "#FLG03"
-			(at 53.34 141.605 0)
+			(at 38.1 144.145 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8207,7 +8230,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 56.896 139.192 0)
+			(at 41.656 141.732 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8217,7 +8240,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 53.34 143.51 0)
+			(at 38.1 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8228,7 +8251,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 53.34 143.51 0)
+			(at 38.1 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8239,7 +8262,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 53.34 143.51 0)
+			(at 38.1 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8970,7 +8993,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 237.49 107.95 0)
+		(at 99.06 140.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8981,7 +9004,7 @@
 		(fields_autoplaced yes)
 		(uuid "3a3c2f9b-83b2-4aba-ad38-ac5455e385fb")
 		(property "Reference" "H3"
-			(at 240.03 106.6799 0)
+			(at 101.6 139.6999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8991,8 +9014,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MountingHole"
-			(at 240.03 109.2199 0)
+		(property "Value" "M3"
+			(at 101.6 142.2399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9003,7 +9026,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
-			(at 237.49 107.95 0)
+			(at 99.06 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9014,7 +9037,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 237.49 107.95 0)
+			(at 99.06 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9025,7 +9048,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 237.49 107.95 0)
+			(at 99.06 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9832,7 +9855,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 156.21 139.7 90)
+		(at 166.37 142.24 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9842,7 +9865,7 @@
 		(dnp no)
 		(uuid "4d4b0883-854e-4245-ae8b-673ff02d4055")
 		(property "Reference" "C16"
-			(at 153.162 138.43 90)
+			(at 163.322 140.97 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9852,7 +9875,7 @@
 			)
 		)
 		(property "Value" "18pF"
-			(at 159.766 138.43 90)
+			(at 169.926 140.97 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9862,7 +9885,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 160.02 138.7348 0)
+			(at 170.18 141.2748 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9873,7 +9896,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 156.21 139.7 0)
+			(at 166.37 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9884,7 +9907,7 @@
 			)
 		)
 		(property "Description" "15 pF C0G MLCC, 0603, 50 V"
-			(at 156.21 139.7 0)
+			(at 166.37 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9895,7 +9918,7 @@
 			)
 		)
 		(property "Manufacturer" "TDK"
-			(at 156.21 139.7 0)
+			(at 166.37 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9906,7 +9929,7 @@
 			)
 		)
 		(property "MPN" "C1608C0G1H150F080AA"
-			(at 156.21 139.7 0)
+			(at 166.37 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9917,7 +9940,7 @@
 			)
 		)
 		(property "DigiKey_PN" "445-7025-1-ND"
-			(at 156.21 139.7 0)
+			(at 166.37 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9928,7 +9951,7 @@
 			)
 		)
 		(property "DigiKey_URL" "https://www.digikey.com/es/products/detail/tdk/C1608C0G1H150F080AA/2674931"
-			(at 156.21 139.7 0)
+			(at 166.37 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9939,7 +9962,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 156.21 139.7 0)
+			(at 166.37 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9950,7 +9973,7 @@
 			)
 		)
 		(property "Rating" "50 V"
-			(at 156.21 139.7 0)
+			(at 166.37 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9961,7 +9984,7 @@
 			)
 		)
 		(property "Sourcing_Status" "Proposed; not for new designs; verify alternative and footprint"
-			(at 156.21 139.7 0)
+			(at 166.37 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10232,7 +10255,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 237.49 97.79 0)
+		(at 67.31 140.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10243,7 +10266,7 @@
 		(fields_autoplaced yes)
 		(uuid "597ec7ef-f628-4306-b6d5-b65c38ba8198")
 		(property "Reference" "H1"
-			(at 240.03 96.5199 0)
+			(at 69.85 139.6999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10253,8 +10276,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MountingHole"
-			(at 240.03 99.0599 0)
+		(property "Value" "M3"
+			(at 69.85 142.2399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10265,7 +10288,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
-			(at 237.49 97.79 0)
+			(at 67.31 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10276,7 +10299,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 237.49 97.79 0)
+			(at 67.31 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10287,7 +10310,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 237.49 97.79 0)
+			(at 67.31 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11169,7 +11192,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 156.21 152.4 90)
+		(at 166.37 154.94 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11179,7 +11202,7 @@
 		(dnp no)
 		(uuid "70aaffd5-877a-4b36-8a70-7a8ac4dd11be")
 		(property "Reference" "C17"
-			(at 153.162 151.13 90)
+			(at 163.322 153.67 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11189,7 +11212,7 @@
 			)
 		)
 		(property "Value" "18pF"
-			(at 159.766 151.13 90)
+			(at 169.926 153.67 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11199,7 +11222,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 160.02 151.4348 0)
+			(at 170.18 153.9748 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11210,7 +11233,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 156.21 152.4 0)
+			(at 166.37 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11221,7 +11244,7 @@
 			)
 		)
 		(property "Description" "15 pF C0G MLCC, 0603, 50 V"
-			(at 156.21 152.4 0)
+			(at 166.37 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11232,7 +11255,7 @@
 			)
 		)
 		(property "Manufacturer" "TDK"
-			(at 156.21 152.4 0)
+			(at 166.37 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11243,7 +11266,7 @@
 			)
 		)
 		(property "MPN" "C1608C0G1H150F080AA"
-			(at 156.21 152.4 0)
+			(at 166.37 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11254,7 +11277,7 @@
 			)
 		)
 		(property "DigiKey_PN" "445-7025-1-ND"
-			(at 156.21 152.4 0)
+			(at 166.37 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11265,7 +11288,7 @@
 			)
 		)
 		(property "DigiKey_URL" "https://www.digikey.com/es/products/detail/tdk/C1608C0G1H150F080AA/2674931"
-			(at 156.21 152.4 0)
+			(at 166.37 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11276,7 +11299,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 156.21 152.4 0)
+			(at 166.37 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11287,7 +11310,7 @@
 			)
 		)
 		(property "Rating" "50 V"
-			(at 156.21 152.4 0)
+			(at 166.37 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11298,7 +11321,7 @@
 			)
 		)
 		(property "Sourcing_Status" "Proposed; not for new designs; verify alternative and footprint"
-			(at 156.21 152.4 0)
+			(at 166.37 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11637,7 +11660,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 45.72 147.32 90)
+		(at 30.48 149.86 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11647,7 +11670,7 @@
 		(dnp no)
 		(uuid "73c2d336-a468-46e6-bd82-4ee4a9478159")
 		(property "Reference" "R26"
-			(at 45.72 145.034 90)
+			(at 30.48 147.574 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11657,7 +11680,7 @@
 			)
 		)
 		(property "Value" "0R"
-			(at 45.72 149.606 90)
+			(at 30.48 152.146 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11667,7 +11690,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 45.72 149.098 90)
+			(at 30.48 151.638 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11678,7 +11701,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 147.32 0)
+			(at 30.48 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11689,7 +11712,7 @@
 			)
 		)
 		(property "Description" "Zero-ohm jumper, 0603"
-			(at 45.72 147.32 0)
+			(at 30.48 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11700,7 +11723,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 45.72 147.32 0)
+			(at 30.48 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11711,7 +11734,7 @@
 			)
 		)
 		(property "MPN" "RC0603JR-070RL"
-			(at 45.72 147.32 0)
+			(at 30.48 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11722,7 +11745,7 @@
 			)
 		)
 		(property "DigiKey_PN" "311-0.0GRCT-ND"
-			(at 45.72 147.32 0)
+			(at 30.48 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11733,7 +11756,7 @@
 			)
 		)
 		(property "DigiKey_URL" "https://www.digikey.com/en/products/detail/yageo/RC0603JR-070RL/729622"
-			(at 45.72 147.32 0)
+			(at 30.48 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11744,7 +11767,7 @@
 			)
 		)
 		(property "Tolerance" "Jumper"
-			(at 45.72 147.32 0)
+			(at 30.48 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11755,7 +11778,7 @@
 			)
 		)
 		(property "Rating" "0.1 W"
-			(at 45.72 147.32 0)
+			(at 30.48 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11766,7 +11789,7 @@
 			)
 		)
 		(property "Sourcing_Status" "Proposed; verify footprint and requirements"
-			(at 45.72 147.32 0)
+			(at 30.48 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13149,7 +13172,7 @@
 	)
 	(symbol
 		(lib_id "Device:Crystal")
-		(at 142.24 146.05 270)
+		(at 152.4 148.59 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13159,7 +13182,7 @@
 		(dnp no)
 		(uuid "8ca55ec3-9345-4e9a-afa5-fa52eab4071e")
 		(property "Reference" "Y1"
-			(at 134.112 146.304 90)
+			(at 144.272 148.844 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13170,7 +13193,7 @@
 			)
 		)
 		(property "Value" "7.3728MHz"
-			(at 130.048 148.336 90)
+			(at 140.208 150.876 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13181,7 +13204,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 142.24 146.05 0)
+			(at 152.4 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13192,7 +13215,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 142.24 146.05 0)
+			(at 152.4 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13203,7 +13226,7 @@
 			)
 		)
 		(property "Description" "Quartz crystal 7.3728 MHz (proposed from reference schematic)"
-			(at 142.24 146.05 0)
+			(at 152.4 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13214,7 +13237,7 @@
 			)
 		)
 		(property "DigiKey_URL" "https://www.digikey.com/en/products/result?keywords=Quartz%20crystal%207.3728%20MHz%20%28proposed%20from%20reference%20schematic%29"
-			(at 142.24 146.05 0)
+			(at 152.4 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13225,7 +13248,7 @@
 			)
 		)
 		(property "Sourcing_Status" "Selection pending; confirm mechanical/electrical requirements; search link only"
-			(at 142.24 146.05 0)
+			(at 152.4 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13236,7 +13259,7 @@
 			)
 		)
 		(property "Manufacturer" "Abracon"
-			(at 142.24 146.05 90)
+			(at 152.4 148.59 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13247,7 +13270,7 @@
 			)
 		)
 		(property "MPN" "ABLS-7.3728MHZ-K4T"
-			(at 142.24 146.05 90)
+			(at 152.4 148.59 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13432,7 +13455,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 176.53 154.94 0)
+		(at 186.69 157.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13442,7 +13465,7 @@
 		(dnp no)
 		(uuid "977fe69a-0954-41fb-a697-193e5402f8dc")
 		(property "Reference" "#PWR06"
-			(at 176.53 161.29 0)
+			(at 186.69 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13453,7 +13476,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 179.324 155.194 0)
+			(at 189.484 157.734 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13463,7 +13486,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 176.53 154.94 0)
+			(at 186.69 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13474,7 +13497,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 176.53 154.94 0)
+			(at 186.69 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13485,7 +13508,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 176.53 154.94 0)
+			(at 186.69 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14059,7 +14082,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Fiducial")
-		(at 238.76 120.65 0)
+		(at 73.66 151.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14070,7 +14093,7 @@
 		(fields_autoplaced yes)
 		(uuid "a8f323cb-dcc1-488b-83b3-0194b5f87eeb")
 		(property "Reference" "FID1"
-			(at 241.3 119.3799 0)
+			(at 76.2 149.8599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14081,7 +14104,7 @@
 			)
 		)
 		(property "Value" "Fiducial"
-			(at 241.3 121.9199 0)
+			(at 76.2 152.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14092,7 +14115,7 @@
 			)
 		)
 		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
-			(at 238.76 120.65 0)
+			(at 73.66 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14103,7 +14126,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 238.76 120.65 0)
+			(at 73.66 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14114,7 +14137,7 @@
 			)
 		)
 		(property "Description" "Fiducial Marker"
-			(at 238.76 120.65 0)
+			(at 73.66 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15666,7 +15689,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 67.31 143.51 0)
+		(at 52.07 146.05 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15676,7 +15699,7 @@
 		(dnp no)
 		(uuid "cf42d688-fd3f-4121-988e-671d2140b1fd")
 		(property "Reference" "#PWR011"
-			(at 67.31 147.32 0)
+			(at 52.07 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15687,7 +15710,7 @@
 			)
 		)
 		(property "Value" "AVDD"
-			(at 67.31 139.7 0)
+			(at 52.07 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15697,7 +15720,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 67.31 143.51 0)
+			(at 52.07 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15708,7 +15731,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 143.51 0)
+			(at 52.07 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15719,7 +15742,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 67.31 143.51 0)
+			(at 52.07 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17288,7 +17311,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 261.62 97.79 0)
+		(at 81.28 140.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17299,7 +17322,7 @@
 		(fields_autoplaced yes)
 		(uuid "fc6052d8-bba7-410f-8b6c-842804dafc78")
 		(property "Reference" "H2"
-			(at 264.16 96.5199 0)
+			(at 83.82 139.6999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17309,8 +17332,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MountingHole"
-			(at 264.16 99.0599 0)
+		(property "Value" "M3"
+			(at 83.82 142.2399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17321,7 +17344,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
-			(at 261.62 97.79 0)
+			(at 81.28 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17332,7 +17355,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 261.62 97.79 0)
+			(at 81.28 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17343,7 +17366,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 261.62 97.79 0)
+			(at 81.28 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
