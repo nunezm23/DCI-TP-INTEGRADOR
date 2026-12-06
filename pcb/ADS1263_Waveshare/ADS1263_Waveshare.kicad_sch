@@ -6963,7 +6963,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ADS1263IPW:SOP65P640X120-28N"
+		(property "Footprint" "Package_SO:TSSOP-28_4.4x9.7mm_P0.65mm"
 			(at 184.15 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -13203,7 +13203,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Crystal:Crystal_SMD_HC49-SD"
+		(property "Footprint" "ADS1263_Custom:Crystal_Abracon_ABLS"
 			(at 152.4 148.59 0)
 			(hide yes)
 			(show_name no)
