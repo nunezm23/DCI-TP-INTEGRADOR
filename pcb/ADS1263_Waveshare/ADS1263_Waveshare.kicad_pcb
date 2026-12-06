@@ -16401,5 +16401,16 @@
 		)
 		(embedded_fonts no)
 	)
+	(gr_rect
+		(start 160 70)
+		(end 230 120)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "a4947def-41f0-477a-a441-e2bfd0f8c8c4")
+	)
 	(embedded_fonts no)
 )
