@@ -1,44 +1,24 @@
-## Trabajo práctico INTEGRADOR de la asignatura DCI ##
-Este repositorio contiene el trabajo práctico final para la asignatura de Diseño de Circuitos Impresos de la carrera de posgrado de FIUBA.
+# Módulo ADS1263
 
-* Autor: XXXXCOMPLETARXXXX
-* Título corto del trabajo:  XXXXCOMPLETARXXXX
-* Descripción:  XXXXCOMPLETARXXXX (Debe aclarar la función y el objetivo del cto.)
-* Cursada: OCT-NOV-DIC 2026
+Trabajo práctico integrador de Diseño de Circuitos Impresos, **CESE DCI26A**. Modalidad **Réplica**. Autor **Marcos Núñez**. PCB Rev. 1.0.
 
+Módulo autónomo de adquisición analógica de 32 bits basado en el [Waveshare High-Precision AD HAT](doc/propuesta/README.md). La interfaz HAT se adaptó a una cabecera SPI de 2 × 5 para el STM32MP157D-DK1. Se conservaron diez entradas analógicas, cinco filtros RC diferenciales y el acceso a AINCOM. El reloj externo utiliza un cristal de 7,3728 MHz.
 
-## Licencia de este trabajo ##
-XXXMENCIONAR ACÁ LA LICENCIAXXX (Editar este párrafo) 
-Y además colcar el archivo de texto de la misma en el directorio raíz.
-Para este TP se pide que la licencia sea de hardware abierto.
-Ver la sección "What license should I use?": https://www.oshwa.org/faq/
+| Característica | Especificación |
+|---|---|
+| Alimentación | 5 V nominales por J6.10. R7 conecta VIN a AVDD. U2 genera VCC de 3,3 V. |
+| Conexiones | J1–J5 para entradas analógicas. J6 para SPI, DRDY y RESET. J7 expone VCC y GND. |
+| PCB | 70 × 50 mm, FR4 de 1,60 mm, dos capas de 35 µm, ENIG. |
+| Montaje | Componentes SMD y pasantes en la cara superior, serigrafía frontal, cuatro agujeros M3 y tres fiduciales. |
 
-## Estructura del TP INTEGRADOR ##
+Se concentró el ruteo en F.Cu y se mantuvo un plano GND continuo en B.Cu. Se seleccionaron pasivos 0805 para facilitar el montaje y el retrabajo. Las pistas de alimentación alcanzan 0,50 mm y los escapes de paso fino utilizan 0,20 mm.
 
-Se propone y se pide utilizar la siguiente estructura.
+## Archivos del proyecto
 
-* doc: Toda la información sobre el circuito, principalmente de autoría o procesamiento propio. Por ejemplo:
-  * Notas de ingeniería propias.
-  * Notas de aplicación propias.
-  * Estudios previos, estado del arte, resumen de las investigaciones.
-  * Notas con cálculos.
-  * Dibujos adicionales.
-  * Fotos de los prototipos.
-  * Presupuestos, cotizaciones.
-* info: Toda la iformación recolectada, principalmente de terceros, como por ejemplo:
-  * Hojas de datos.
-  * Notas de aplicación.
-  * Info de productos comerciales.
-  * Info en internet.
-* pcb: Archivos de diseño esquemático y pcb.
+- [Proyecto KiCad](pcb/ADS1263_Waveshare/ADS1263_Waveshare.kicad_pro). La apertura se realiza desde el administrador de KiCad 10.0.8. Las [bibliotecas](pcb/libraries/) y los [modelos STEP](pcb/models/) se resuelven desde el repositorio.
+- [Checklist DCI26A](doc/checklist/DCI26A-Checklist.xlsx), [referencia de la propuesta](doc/propuesta/README.md) y [hojas de datos oficiales](info/README.md).
+- [Verificación del diseño](FINAL_PROJECT_REPORT.md), con resultados de ERC y DRC, portabilidad y balance de cobre.
 
-Dependiendo la magnitud del proyecto, tendremos más o menos información en estos directorios. 
-Revisar los README.md en cada directorio para conocer las pautas de cada uno para este TP.
+Se obtuvieron cero errores y advertencias en ERC y DRC, cero conexiones pendientes y cero diferencias de paridad. El funcionamiento con el STM32MP157D-DK1, el ajuste de los conectores y el desempeño analógico requieren pruebas sobre una placa fabricada. La resolución nominal del ADC no equivale a la resolución efectiva del módulo.
 
-NOTA: El alumno puede y debe borrar de este archivo todo lo que considere necesario, por ejemplo las aclaraciones del docente y esta misma nota.
-
-## Obligatorios para el TP INTEGRADOR ##
-* doc/propuesta/README.md (con textos y links, formato markdown, a imágenes que deben estar en el mismo repo. Las imágenes son las que se piden en las pautas de TP).
-* info/*.pdf (Se piden solo las hojas de datos de los componentes relevantes como circuitos integrados, conectores particulares, módulos, etc. No es necesario poner hojas de pasivos, discretos comunes, conectores estándar.)
-* pcb/* (Acá va el proyecto KiCad, modelos 3D, bibliotecas particulares y archivos generados como BOM, gerbers, etc.). EVITE subir al git archivos temporales de KiCad. Se recomienda usar un .gitignore adecuado.
-* El alumnos es libre de agregar otras cosas, pero siempre tenga en cuenta que el repositorio es público. Evitar colocar información personal o documentación confidencial. 
+El diseño propio se licencia bajo [CERN-OHL-P-2.0](LICENSE). Los materiales y [modelos de terceros](pcb/models/AVISOS-MODELOS.md) conservan sus atribuciones y condiciones.

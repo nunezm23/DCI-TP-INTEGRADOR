@@ -1,3 +1,6 @@
-## Documentación ##
-Para el alcance del TP solo es obligatorio completar el subdirectorio de "propuesta".
+# Documentación académica
+
+- [Lista de verificación CESE DCI26A](checklist/DCI26A-Checklist.xlsx)
+- [Propuesta y referencia de Waveshare](propuesta/README.md)
+- [Hojas de datos oficiales](../info/README.md)
 

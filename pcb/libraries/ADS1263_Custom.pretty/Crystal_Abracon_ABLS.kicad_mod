@@ -172,7 +172,7 @@
 		(uuid "613b41b6-4729-4ca6-8251-74c7394262a8")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Crystal.3dshapes/Crystal_SMD_HC49-SD.step"
+	(model "${KIPRJMOD}/../models/Crystal.3dshapes/Crystal_SMD_HC49-SD.step"
 		(offset
 			(xyz 0 0 0)
 		)

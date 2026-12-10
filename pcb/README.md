@@ -1,9 +1,5 @@
-## Archivos Kicad ##
+# Proyecto KiCad
 
-En este directorio debería ir:
+El proyecto se abre desde [ADS1263_Waveshare.kicad_pro](ADS1263_Waveshare/ADS1263_Waveshare.kicad_pro) en KiCad 10.0.8. Se conservaron el esquemático y la PCB editables junto con las tablas de bibliotecas del proyecto.
 
-* Archivos de proyecto.
-* Esquemático.
-* PCB.
-* Modelos  3D (subcarpeta)
-* Bibliotecas de símbolos y huellas externas (si son necesarios y preferentemente en subcarpetas).
+Las tablas apuntan a [las bibliotecas del proyecto](libraries/) mediante rutas relativas. Las 57 asociaciones de la PCB utilizan nueve [modelos STEP locales](models/), acompañados por sus [avisos de licencia](models/AVISOS-MODELOS.md).

@@ -1,5 +1,5 @@
 (fp_lib_table
 	(version 7)
 	(lib (name "ADS1263IPW") (type "KiCad") (uri "${KIPRJMOD}/../libraries/ADS1263/ADS1263IPW.pretty") (options "") (descr ""))
-	(lib (name "ADS1263_Custom") (type "KiCad") (uri "C:/Users/mnnun/OneDrive/Documents/GitHub/DCI-TP-INTEGRADOR/pcb/libraries/ADS1263_Custom.pretty") (options "") (descr ""))
+	(lib (name "ADS1263_Custom") (type "KiCad") (uri "${KIPRJMOD}/../libraries/ADS1263_Custom.pretty") (options "") (descr ""))
 )

@@ -1,0 +1,16 @@
+# Conservar los finales de línea de los archivos KiCad validados.
+pcb/ADS1263_Waveshare/ADS1263_Waveshare.kicad_pcb text eol=crlf
+pcb/ADS1263_Waveshare/ADS1263_Waveshare.kicad_sch text eol=crlf
+pcb/ADS1263_Waveshare/ADS1263_Waveshare.kicad_pro text eol=lf
+pcb/ADS1263_Waveshare/fp-lib-table text eol=crlf
+pcb/ADS1263_Waveshare/sym-lib-table text eol=lf
+pcb/libraries/ADS1263/ADS1263IPW.kicad_sym text eol=lf
+pcb/libraries/ADS1263/ADS1263IPW.pretty/SOP65P640X120-28N.kicad_mod text eol=lf
+pcb/libraries/ADS1263_Custom.pretty/Crystal_Abracon_ABLS.kicad_mod text eol=crlf
+pcb/libraries/RT9193-33GB/RT9193-33GB.kicad_sym text eol=crlf
+pcb/libraries/RT9193-33GB/SOT94P279X129-5N.kicad_mod text eol=lf
+
+# Conservar los bytes de los documentos y modelos binarios o de terceros.
+*.pdf binary
+*.xlsx binary
+pcb/models/**/*.step -text
